@@ -1,0 +1,37 @@
+{
+  "title": "Notices",
+  "filter": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "category": {
+    "classes": "Classes",
+    "exams": "Exams",
+    "general": "General"
+  },
+  "markAllRead": "Mark all read",
+  "badge": {
+    "new": "New"
+  },
+  "empty": {
+    "caughtUp": "You're all caught up",
+    "noNotices": "No notices yet",
+    "subtitle": "New notices from your school show up here"
+  },
+  "error": {
+    "load": "Couldn't load notices",
+    "connection": "Check your connection and try again.",
+    "markRead": "Couldn't mark as read"
+  },
+  "retry": "Retry",
+  "debug": {
+    "simulateNextError": "Simulate Next Error"
+  },
+  "time": {
+    "justNow": "just now",
+    "minutesAgo": "{{count}} minutes ago",
+    "hoursAgo": "{{count}} hours ago",
+    "yesterday": "Yesterday",
+    "daysAgo": "{{count}} days ago"
+  }
+}

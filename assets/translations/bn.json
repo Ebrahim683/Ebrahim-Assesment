@@ -1,0 +1,37 @@
+{
+  "title": "নোটিস",
+  "filter": {
+    "all": "সব",
+    "unread": "অপঠিত"
+  },
+  "category": {
+    "classes": "ক্লাস",
+    "exams": "পরীক্ষা",
+    "general": "সাধারণ"
+  },
+  "markAllRead": "সবকথা পঠিত চিহ্নিত করুন",
+  "badge": {
+    "new": "নতুন"
+  },
+  "empty": {
+    "caughtUp": "আপনি সব নোটিস দেখে ফেলেছেন",
+    "noNotices": "এখনও কোন নোটিস নেই",
+    "subtitle": "আপনার স্কুলের নতুন নোটিসগুলো এখানে দেখাবে"
+  },
+  "error": {
+    "load": "নোটিস লোড করা যায়নি",
+    "connection": "সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "markRead": "পঠিত চিহ্নিত করা যায়নি"
+  },
+  "retry": "আবার চেষ্টা করুন",
+  "debug": {
+    "simulateNextError": "পরবর্তী ত্রুটি সিমুলেট করুন"
+  },
+  "time": {
+    "justNow": "এখনই",
+    "minutesAgo": "{{count}} মিনিট আগে",
+    "hoursAgo": "{{count}} ঘণ্টা আগে",
+    "yesterday": "গতকাল",
+    "daysAgo": "{{count}} দিন আগে"
+  }
+}
