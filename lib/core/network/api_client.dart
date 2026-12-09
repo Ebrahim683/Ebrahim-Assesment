@@ -70,7 +70,8 @@ class MockApiClient implements ApiClient {
     );
 
     final jsonString = await rootBundle.loadString('assets/mock/notices.json');
-    final List<dynamic> rawList = jsonDecode(jsonString);
+    final json = jsonDecode(jsonString) as Map<String, dynamic>;
+    final List<dynamic> rawList = json['notices'] as List<dynamic>;
     final adapter = MockNoticeAdapter(rawList.cast<Map<String, dynamic>>());
     dio.interceptors.add(adapter);
 
