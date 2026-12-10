@@ -61,7 +61,7 @@ AI was used to scaffold the feature, refine empty states, add swipe and attachme
 
 ## Demo Recording
 
-<video src="screen_recording/ss_recording.mp4" controls width="360"></video>
+https://github.com/user-attachments/assets/28e76ced-dc29-450d-8822-99c975266965
 
 ## Screenshots
 
