@@ -8,9 +8,40 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'package:ebrahim_assesmnent/app/app.dart';
 import 'package:ebrahim_assesmnent/core/constants/app_asset.dart';
+import 'package:ebrahim_assesmnent/features/notices/data/repositories/notice_repository_provider.dart';
+import 'package:ebrahim_assesmnent/features/notices/domain/entities/notice.dart';
+import 'package:ebrahim_assesmnent/features/notices/domain/repositories/notice_repository.dart';
+
+class MockNoticeRepository implements NoticeRepository {
+  @override
+  Future<List<Notice>> getNotices({bool unreadOnly = false}) async => [];
+
+  @override
+  Future<void> markAsRead(String id) async {}
+
+  @override
+  Future<void> markAsUnread(String id) async {}
+
+  @override
+  Future<int> markAllAsRead() async => 0;
+
+  @override
+  Future<void> resetReadStates() async {}
+
+  @override
+  void setFailNextRequest(bool value) {}
+
+  @override
+  void triggerNextFailure() {}
+
+  @override
+  bool get shouldFailNextRequest => false;
+}
 
 void main() {
   setUpAll(() {
@@ -22,12 +53,20 @@ void main() {
   ) async {
     // Build our app and trigger a frame.
     await tester.pumpWidget(
-      EasyLocalization(
-        supportedLocales: const [Locale('en'), Locale('bn')],
-        startLocale: const Locale('en'),
-        path: AppAsset.translations,
-        fallbackLocale: const Locale('en'),
-        child: const App(),
+      ScreenUtilInit(
+        designSize: const Size(375, 812),
+        child: ProviderScope(
+          overrides: [
+            noticeRepositoryProvider.overrideWithValue(MockNoticeRepository()),
+          ],
+          child: EasyLocalization(
+            supportedLocales: const [Locale('en'), Locale('bn')],
+            startLocale: const Locale('en'),
+            path: AppAsset.translations,
+            fallbackLocale: const Locale('en'),
+            child: const App(),
+          ),
+        ),
       ),
     );
 

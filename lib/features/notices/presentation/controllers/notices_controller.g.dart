@@ -18,7 +18,7 @@ final class NoticesControllerProvider
     : super(
         from: null,
         argument: null,
-        retry: null,
+        retry: _noRetry,
         name: r'noticesControllerProvider',
         isAutoDispose: true,
         dependencies: null,
@@ -33,7 +33,7 @@ final class NoticesControllerProvider
   NoticesController create() => NoticesController();
 }
 
-String _$noticesControllerHash() => r'494f92ff4227cfc13c987a4aa3229255a8dd6395';
+String _$noticesControllerHash() => r'75ad88122aa381a25a7328365b188b5dbebad46d';
 
 abstract class _$NoticesController extends $AsyncNotifier<NoticesState> {
   FutureOr<NoticesState> build();

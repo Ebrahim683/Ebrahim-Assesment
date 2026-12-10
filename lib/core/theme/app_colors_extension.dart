@@ -8,12 +8,14 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
   final Color unreadBadge;
   final Color categoryPillBg;
   final Color categoryPillText;
+  final Color retryAction;
 
   const AppColorsExtension({
     required this.unreadCardTint,
     required this.unreadBadge,
     required this.categoryPillBg,
     required this.categoryPillText,
+    required this.retryAction,
   });
 
   @override
@@ -22,12 +24,14 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
     Color? unreadBadge,
     Color? categoryPillBg,
     Color? categoryPillText,
+    Color? retryAction,
   }) {
     return AppColorsExtension(
       unreadCardTint: unreadCardTint ?? this.unreadCardTint,
       unreadBadge: unreadBadge ?? this.unreadBadge,
       categoryPillBg: categoryPillBg ?? this.categoryPillBg,
       categoryPillText: categoryPillText ?? this.categoryPillText,
+      retryAction: retryAction ?? this.retryAction,
     );
   }
 
@@ -43,6 +47,7 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
         other.categoryPillText,
         t,
       )!,
+      retryAction: Color.lerp(retryAction, other.retryAction, t)!,
     );
   }
 }

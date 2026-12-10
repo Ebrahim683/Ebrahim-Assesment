@@ -8,6 +8,8 @@ class Notice {
   final DateTime publishedAt;
   final bool isRead;
   final String? attachmentUrl;
+  final String? attachmentLabelEn;
+  final String? attachmentLabelBn;
 
   const Notice({
     required this.id,
@@ -19,6 +21,8 @@ class Notice {
     required this.publishedAt,
     required this.isRead,
     this.attachmentUrl,
+    this.attachmentLabelEn,
+    this.attachmentLabelBn,
   });
 
   Notice copyWith({
@@ -31,6 +35,8 @@ class Notice {
     DateTime? publishedAt,
     bool? isRead,
     String? attachmentUrl,
+    String? attachmentLabelEn,
+    String? attachmentLabelBn,
   }) {
     return Notice(
       id: id ?? this.id,
@@ -42,7 +48,22 @@ class Notice {
       publishedAt: publishedAt ?? this.publishedAt,
       isRead: isRead ?? this.isRead,
       attachmentUrl: attachmentUrl ?? this.attachmentUrl,
+      attachmentLabelEn: attachmentLabelEn ?? this.attachmentLabelEn,
+      attachmentLabelBn: attachmentLabelBn ?? this.attachmentLabelBn,
     );
+  }
+
+  bool get hasAttachment => attachmentUrl != null && attachmentUrl!.isNotEmpty;
+
+  /// Localized attachment label, or `null` when the notice has no label. The
+  /// UI supplies the fallback text, because it owns localization.
+  String? localizedAttachmentLabel(String langCode) {
+    switch (langCode) {
+      case 'bn':
+        return attachmentLabelBn ?? attachmentLabelEn;
+      default:
+        return attachmentLabelEn ?? attachmentLabelBn;
+    }
   }
 
   String localizedTitle(String langCode) {
@@ -75,7 +96,9 @@ class Notice {
         other.bodyBn == bodyBn &&
         other.publishedAt == publishedAt &&
         other.isRead == isRead &&
-        other.attachmentUrl == attachmentUrl;
+        other.attachmentUrl == attachmentUrl &&
+        other.attachmentLabelEn == attachmentLabelEn &&
+        other.attachmentLabelBn == attachmentLabelBn;
   }
 
   @override
@@ -90,6 +113,8 @@ class Notice {
       publishedAt,
       isRead,
       attachmentUrl,
+      attachmentLabelEn,
+      attachmentLabelBn,
     );
   }
 

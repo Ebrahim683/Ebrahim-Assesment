@@ -15,7 +15,7 @@ sealed class NoticesState with _$NoticesState {
     required String? expandedNoticeId,
     required Set<String> inFlightReadIds,
     required bool isMarkingAllRead,
-    required bool failNextArmed,
+    required bool isNextRequestArmed,
     Failure? error,
   }) = _NoticesState;
 

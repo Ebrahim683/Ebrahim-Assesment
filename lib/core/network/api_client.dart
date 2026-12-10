@@ -28,12 +28,22 @@ abstract class ApiClient {
   /// server returns correct `is_read` flags after a restart.
   void seedReadIds(Iterable<String> ids);
 
+  /// Seeds locally-persisted unread notice IDs into the remote source, so a
+  /// notice marked unread from the fixture stays unread after a restart.
+  void seedUnreadIds(Iterable<String> ids);
+
+  /// Clears the in-memory read state, back to the bundled fixture values.
+  void resetReadStates();
+
   /// Read-only view of read notice IDs currently held by the remote source.
   Set<String> get readIds;
 
   /// Deterministic debug switch. When enabled, the very next request fails
   /// once with a simulated error and the flag resets to `false` automatically.
   void setFailNextRequest(bool value);
+
+  /// Arms one simulated failure for the next request.
+  void triggerNextFailure();
 
   /// Whether the next request is configured to fail.
   bool get shouldFailNextRequest;
@@ -51,10 +61,19 @@ class MockApiClient implements ApiClient {
   void seedReadIds(Iterable<String> ids) => _adapter.seedReadIds(ids);
 
   @override
+  void seedUnreadIds(Iterable<String> ids) => _adapter.seedUnreadIds(ids);
+
+  @override
+  void resetReadStates() => _adapter.resetReadStates();
+
+  @override
   Set<String> get readIds => _adapter.readIds;
 
   @override
   void setFailNextRequest(bool value) => _adapter.setFailNextRequest(value);
+
+  @override
+  void triggerNextFailure() => _adapter.triggerNextFailure();
 
   @override
   bool get shouldFailNextRequest => _adapter.shouldFailNextRequest;

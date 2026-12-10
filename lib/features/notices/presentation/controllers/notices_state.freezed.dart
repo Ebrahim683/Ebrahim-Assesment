@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$NoticesState {
 
- List<Notice> get notices; NoticeFilter get filter; String? get selectedCategory; String? get expandedNoticeId; Set<String> get inFlightReadIds; bool get isMarkingAllRead; bool get failNextArmed; Failure? get error;
+ List<Notice> get notices; NoticeFilter get filter; String? get selectedCategory; String? get expandedNoticeId; Set<String> get inFlightReadIds; bool get isMarkingAllRead; bool get isNextRequestArmed; Failure? get error;
 /// Create a copy of NoticesState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -27,20 +27,20 @@ $NoticesStateCopyWith<NoticesState> get copyWith => _$NoticesStateCopyWithImpl<N
 @override
 bool operator ==(Object other) {
   final _this = this as NoticesState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NoticesState&&const DeepCollectionEquality().equals(other.notices, _this.notices)&&(identical(other.filter, _this.filter) || other.filter == _this.filter)&&(identical(other.selectedCategory, _this.selectedCategory) || other.selectedCategory == _this.selectedCategory)&&(identical(other.expandedNoticeId, _this.expandedNoticeId) || other.expandedNoticeId == _this.expandedNoticeId)&&const DeepCollectionEquality().equals(other.inFlightReadIds, _this.inFlightReadIds)&&(identical(other.isMarkingAllRead, _this.isMarkingAllRead) || other.isMarkingAllRead == _this.isMarkingAllRead)&&(identical(other.failNextArmed, _this.failNextArmed) || other.failNextArmed == _this.failNextArmed)&&(identical(other.error, _this.error) || other.error == _this.error));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NoticesState&&const DeepCollectionEquality().equals(other.notices, _this.notices)&&(identical(other.filter, _this.filter) || other.filter == _this.filter)&&(identical(other.selectedCategory, _this.selectedCategory) || other.selectedCategory == _this.selectedCategory)&&(identical(other.expandedNoticeId, _this.expandedNoticeId) || other.expandedNoticeId == _this.expandedNoticeId)&&const DeepCollectionEquality().equals(other.inFlightReadIds, _this.inFlightReadIds)&&(identical(other.isMarkingAllRead, _this.isMarkingAllRead) || other.isMarkingAllRead == _this.isMarkingAllRead)&&(identical(other.isNextRequestArmed, _this.isNextRequestArmed) || other.isNextRequestArmed == _this.isNextRequestArmed)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
 int get hashCode {
   final _this = this as NoticesState;
-  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.notices),_this.filter,_this.selectedCategory,_this.expandedNoticeId,const DeepCollectionEquality().hash(_this.inFlightReadIds),_this.isMarkingAllRead,_this.failNextArmed,_this.error);
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.notices),_this.filter,_this.selectedCategory,_this.expandedNoticeId,const DeepCollectionEquality().hash(_this.inFlightReadIds),_this.isMarkingAllRead,_this.isNextRequestArmed,_this.error);
 }
 
 @override
 String toString() {
   final _this = this as NoticesState;
-  return 'NoticesState(notices: ${_this.notices}, filter: ${_this.filter}, selectedCategory: ${_this.selectedCategory}, expandedNoticeId: ${_this.expandedNoticeId}, inFlightReadIds: ${_this.inFlightReadIds}, isMarkingAllRead: ${_this.isMarkingAllRead}, failNextArmed: ${_this.failNextArmed}, error: ${_this.error})';
+  return 'NoticesState(notices: ${_this.notices}, filter: ${_this.filter}, selectedCategory: ${_this.selectedCategory}, expandedNoticeId: ${_this.expandedNoticeId}, inFlightReadIds: ${_this.inFlightReadIds}, isMarkingAllRead: ${_this.isMarkingAllRead}, isNextRequestArmed: ${_this.isNextRequestArmed}, error: ${_this.error})';
 }
 
 
@@ -51,7 +51,7 @@ abstract mixin class $NoticesStateCopyWith<$Res>  {
   factory $NoticesStateCopyWith(NoticesState value, $Res Function(NoticesState) _then) = _$NoticesStateCopyWithImpl;
 @useResult
 $Res call({
- List<Notice> notices, NoticeFilter filter, String? selectedCategory, String? expandedNoticeId, Set<String> inFlightReadIds, bool isMarkingAllRead, bool failNextArmed, Failure? error
+ List<Notice> notices, NoticeFilter filter, String? selectedCategory, String? expandedNoticeId, Set<String> inFlightReadIds, bool isMarkingAllRead, bool isNextRequestArmed, Failure? error
 });
 
 
@@ -68,7 +68,7 @@ class _$NoticesStateCopyWithImpl<$Res>
 
 /// Create a copy of NoticesState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? notices = null,Object? filter = null,Object? selectedCategory = freezed,Object? expandedNoticeId = freezed,Object? inFlightReadIds = null,Object? isMarkingAllRead = null,Object? failNextArmed = null,Object? error = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? notices = null,Object? filter = null,Object? selectedCategory = freezed,Object? expandedNoticeId = freezed,Object? inFlightReadIds = null,Object? isMarkingAllRead = null,Object? isNextRequestArmed = null,Object? error = freezed,}) {
   return _then(NoticesState(
 notices: null == notices ? _self.notices : notices // ignore: cast_nullable_to_non_nullable
 as List<Notice>,filter: null == filter ? _self.filter : filter // ignore: cast_nullable_to_non_nullable
@@ -76,7 +76,7 @@ as NoticeFilter,selectedCategory: freezed == selectedCategory ? _self.selectedCa
 as String?,expandedNoticeId: freezed == expandedNoticeId ? _self.expandedNoticeId : expandedNoticeId // ignore: cast_nullable_to_non_nullable
 as String?,inFlightReadIds: null == inFlightReadIds ? _self.inFlightReadIds : inFlightReadIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,isMarkingAllRead: null == isMarkingAllRead ? _self.isMarkingAllRead : isMarkingAllRead // ignore: cast_nullable_to_non_nullable
-as bool,failNextArmed: null == failNextArmed ? _self.failNextArmed : failNextArmed // ignore: cast_nullable_to_non_nullable
+as bool,isNextRequestArmed: null == isNextRequestArmed ? _self.isNextRequestArmed : isNextRequestArmed // ignore: cast_nullable_to_non_nullable
 as bool,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as Failure?,
   ));
@@ -172,10 +172,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<Notice> notices,  NoticeFilter filter,  String? selectedCategory,  String? expandedNoticeId,  Set<String> inFlightReadIds,  bool isMarkingAllRead,  bool failNextArmed,  Failure? error)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<Notice> notices,  NoticeFilter filter,  String? selectedCategory,  String? expandedNoticeId,  Set<String> inFlightReadIds,  bool isMarkingAllRead,  bool isNextRequestArmed,  Failure? error)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _NoticesState() when $default != null:
-return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expandedNoticeId,_that.inFlightReadIds,_that.isMarkingAllRead,_that.failNextArmed,_that.error);case _:
+return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expandedNoticeId,_that.inFlightReadIds,_that.isMarkingAllRead,_that.isNextRequestArmed,_that.error);case _:
   return orElse();
 
 }
@@ -193,10 +193,10 @@ return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expanded
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<Notice> notices,  NoticeFilter filter,  String? selectedCategory,  String? expandedNoticeId,  Set<String> inFlightReadIds,  bool isMarkingAllRead,  bool failNextArmed,  Failure? error)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<Notice> notices,  NoticeFilter filter,  String? selectedCategory,  String? expandedNoticeId,  Set<String> inFlightReadIds,  bool isMarkingAllRead,  bool isNextRequestArmed,  Failure? error)  $default,) {final _that = this;
 switch (_that) {
 case _NoticesState():
-return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expandedNoticeId,_that.inFlightReadIds,_that.isMarkingAllRead,_that.failNextArmed,_that.error);}
+return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expandedNoticeId,_that.inFlightReadIds,_that.isMarkingAllRead,_that.isNextRequestArmed,_that.error);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -210,10 +210,10 @@ return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expanded
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<Notice> notices,  NoticeFilter filter,  String? selectedCategory,  String? expandedNoticeId,  Set<String> inFlightReadIds,  bool isMarkingAllRead,  bool failNextArmed,  Failure? error)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<Notice> notices,  NoticeFilter filter,  String? selectedCategory,  String? expandedNoticeId,  Set<String> inFlightReadIds,  bool isMarkingAllRead,  bool isNextRequestArmed,  Failure? error)?  $default,) {final _that = this;
 switch (_that) {
 case _NoticesState() when $default != null:
-return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expandedNoticeId,_that.inFlightReadIds,_that.isMarkingAllRead,_that.failNextArmed,_that.error);case _:
+return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expandedNoticeId,_that.inFlightReadIds,_that.isMarkingAllRead,_that.isNextRequestArmed,_that.error);case _:
   return null;
 
 }
@@ -225,7 +225,7 @@ return $default(_that.notices,_that.filter,_that.selectedCategory,_that.expanded
 
 
 class _NoticesState extends NoticesState {
-  const _NoticesState({required  List<Notice> notices, required this.filter, required this.selectedCategory, required this.expandedNoticeId, required  Set<String> inFlightReadIds, required this.isMarkingAllRead, required this.failNextArmed, this.error}): _notices = notices,_inFlightReadIds = inFlightReadIds,super._();
+  const _NoticesState({required  List<Notice> notices, required this.filter, required this.selectedCategory, required this.expandedNoticeId, required  Set<String> inFlightReadIds, required this.isMarkingAllRead, required this.isNextRequestArmed, this.error}): _notices = notices,_inFlightReadIds = inFlightReadIds,super._();
   
 
  final  List<Notice> _notices;
@@ -246,7 +246,7 @@ class _NoticesState extends NoticesState {
 }
 
 @override final  bool isMarkingAllRead;
-@override final  bool failNextArmed;
+@override final  bool isNextRequestArmed;
 @override final  Failure? error;
 
 /// Create a copy of NoticesState
@@ -259,18 +259,18 @@ _$NoticesStateCopyWith<_NoticesState> get copyWith => __$NoticesStateCopyWithImp
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NoticesState&&const DeepCollectionEquality().equals(other.notices, _notices)&&(identical(other.filter, filter) || other.filter == filter)&&(identical(other.selectedCategory, selectedCategory) || other.selectedCategory == selectedCategory)&&(identical(other.expandedNoticeId, expandedNoticeId) || other.expandedNoticeId == expandedNoticeId)&&const DeepCollectionEquality().equals(other.inFlightReadIds, _inFlightReadIds)&&(identical(other.isMarkingAllRead, isMarkingAllRead) || other.isMarkingAllRead == isMarkingAllRead)&&(identical(other.failNextArmed, failNextArmed) || other.failNextArmed == failNextArmed)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NoticesState&&const DeepCollectionEquality().equals(other.notices, _notices)&&(identical(other.filter, filter) || other.filter == filter)&&(identical(other.selectedCategory, selectedCategory) || other.selectedCategory == selectedCategory)&&(identical(other.expandedNoticeId, expandedNoticeId) || other.expandedNoticeId == expandedNoticeId)&&const DeepCollectionEquality().equals(other.inFlightReadIds, _inFlightReadIds)&&(identical(other.isMarkingAllRead, isMarkingAllRead) || other.isMarkingAllRead == isMarkingAllRead)&&(identical(other.isNextRequestArmed, isNextRequestArmed) || other.isNextRequestArmed == isNextRequestArmed)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_notices),filter,selectedCategory,expandedNoticeId,const DeepCollectionEquality().hash(_inFlightReadIds),isMarkingAllRead,failNextArmed,error);
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_notices),filter,selectedCategory,expandedNoticeId,const DeepCollectionEquality().hash(_inFlightReadIds),isMarkingAllRead,isNextRequestArmed,error);
 }
 
 @override
 String toString() {
-    return 'NoticesState(notices: $notices, filter: $filter, selectedCategory: $selectedCategory, expandedNoticeId: $expandedNoticeId, inFlightReadIds: $inFlightReadIds, isMarkingAllRead: $isMarkingAllRead, failNextArmed: $failNextArmed, error: $error)';
+    return 'NoticesState(notices: $notices, filter: $filter, selectedCategory: $selectedCategory, expandedNoticeId: $expandedNoticeId, inFlightReadIds: $inFlightReadIds, isMarkingAllRead: $isMarkingAllRead, isNextRequestArmed: $isNextRequestArmed, error: $error)';
 }
 
 
@@ -281,7 +281,7 @@ abstract mixin class _$NoticesStateCopyWith<$Res> implements $NoticesStateCopyWi
   factory _$NoticesStateCopyWith(_NoticesState value, $Res Function(_NoticesState) _then) = __$NoticesStateCopyWithImpl;
 @override @useResult
 $Res call({
- List<Notice> notices, NoticeFilter filter, String? selectedCategory, String? expandedNoticeId, Set<String> inFlightReadIds, bool isMarkingAllRead, bool failNextArmed, Failure? error
+ List<Notice> notices, NoticeFilter filter, String? selectedCategory, String? expandedNoticeId, Set<String> inFlightReadIds, bool isMarkingAllRead, bool isNextRequestArmed, Failure? error
 });
 
 
@@ -298,7 +298,7 @@ class __$NoticesStateCopyWithImpl<$Res>
 
 /// Create a copy of NoticesState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? notices = null,Object? filter = null,Object? selectedCategory = freezed,Object? expandedNoticeId = freezed,Object? inFlightReadIds = null,Object? isMarkingAllRead = null,Object? failNextArmed = null,Object? error = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? notices = null,Object? filter = null,Object? selectedCategory = freezed,Object? expandedNoticeId = freezed,Object? inFlightReadIds = null,Object? isMarkingAllRead = null,Object? isNextRequestArmed = null,Object? error = freezed,}) {
   return _then(_NoticesState(
 notices: null == notices ? _self._notices : notices // ignore: cast_nullable_to_non_nullable
 as List<Notice>,filter: null == filter ? _self.filter : filter // ignore: cast_nullable_to_non_nullable
@@ -306,7 +306,7 @@ as NoticeFilter,selectedCategory: freezed == selectedCategory ? _self.selectedCa
 as String?,expandedNoticeId: freezed == expandedNoticeId ? _self.expandedNoticeId : expandedNoticeId // ignore: cast_nullable_to_non_nullable
 as String?,inFlightReadIds: null == inFlightReadIds ? _self._inFlightReadIds : inFlightReadIds // ignore: cast_nullable_to_non_nullable
 as Set<String>,isMarkingAllRead: null == isMarkingAllRead ? _self.isMarkingAllRead : isMarkingAllRead // ignore: cast_nullable_to_non_nullable
-as bool,failNextArmed: null == failNextArmed ? _self.failNextArmed : failNextArmed // ignore: cast_nullable_to_non_nullable
+as bool,isNextRequestArmed: null == isNextRequestArmed ? _self.isNextRequestArmed : isNextRequestArmed // ignore: cast_nullable_to_non_nullable
 as bool,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as Failure?,
   ));

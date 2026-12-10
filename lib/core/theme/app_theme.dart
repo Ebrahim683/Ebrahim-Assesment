@@ -54,6 +54,7 @@ class AppTheme {
           unreadBadge: _primary,
           categoryPillBg: _primaryContainer,
           categoryPillText: _primary,
+          retryAction: Color(0xFFF2B33D),
         ),
       ],
     );
@@ -65,7 +66,7 @@ class AppTheme {
       seedColor: _primary,
       brightness: Brightness.dark,
       surface: const Color(0xFF0A1A21),
-      onSurface: _onSurface,
+      onSurface: const Color(0xFFE6F4F8),
       error: _error,
     );
 
@@ -96,6 +97,7 @@ class AppTheme {
           unreadBadge: Color(0xFF4FD1E5),
           categoryPillBg: Color(0xFF103A4A),
           categoryPillText: Color(0xFF7FD4E4),
+          retryAction: Color(0xFFFFC85C),
         ),
       ],
     );

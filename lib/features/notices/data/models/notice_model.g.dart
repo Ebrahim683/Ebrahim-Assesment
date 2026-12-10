@@ -18,6 +18,8 @@ _NoticeModel _$NoticeModelFromJson(Map<String, dynamic> json) => _NoticeModel(
       : DateTime.parse(json['published_at'] as String),
   isRead: json['is_read'] as bool?,
   attachmentUrl: json['attachment_url'] as String?,
+  attachmentLabelEn: json['attachment_label_en'] as String?,
+  attachmentLabelBn: json['attachment_label_bn'] as String?,
 );
 
 Map<String, dynamic> _$NoticeModelToJson(_NoticeModel instance) =>
@@ -31,4 +33,6 @@ Map<String, dynamic> _$NoticeModelToJson(_NoticeModel instance) =>
       'published_at': instance.publishedAt?.toIso8601String(),
       'is_read': instance.isRead,
       'attachment_url': instance.attachmentUrl,
+      'attachment_label_en': instance.attachmentLabelEn,
+      'attachment_label_bn': instance.attachmentLabelBn,
     };

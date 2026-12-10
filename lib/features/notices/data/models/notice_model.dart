@@ -20,6 +20,8 @@ sealed class NoticeModel with _$NoticeModel {
     @JsonKey(name: 'published_at') DateTime? publishedAt,
     @JsonKey(name: 'is_read') bool? isRead,
     @JsonKey(name: 'attachment_url') String? attachmentUrl,
+    @JsonKey(name: 'attachment_label_en') String? attachmentLabelEn,
+    @JsonKey(name: 'attachment_label_bn') String? attachmentLabelBn,
   }) = _NoticeModel;
 
   factory NoticeModel.fromJson(Map<String, dynamic> json) =>
@@ -37,6 +39,8 @@ sealed class NoticeModel with _$NoticeModel {
       publishedAt: entity.publishedAt,
       isRead: entity.isRead,
       attachmentUrl: entity.attachmentUrl,
+      attachmentLabelEn: entity.attachmentLabelEn,
+      attachmentLabelBn: entity.attachmentLabelBn,
     );
   }
 }
@@ -57,6 +61,8 @@ extension NoticeModelToEntity on NoticeModel {
       publishedAt: publishedAt ?? DateTime(1970),
       isRead: isRead ?? false,
       attachmentUrl: attachmentUrl,
+      attachmentLabelEn: attachmentLabelEn,
+      attachmentLabelBn: attachmentLabelBn,
     );
   }
 }

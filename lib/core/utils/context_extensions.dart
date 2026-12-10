@@ -19,23 +19,26 @@ extension ContextColors on BuildContext {
   }
 }
 
-/// Displays a [SnackBar] with an optional [SnackBarAction] (e.g. Retry).
-///
-/// Safe to call from any [BuildContext] that has a [ScaffoldMessenger] in scope.
-void showSnackBar(
-  BuildContext context, {
-  required String message,
-  String? actionLabel,
-  VoidCallback? onActionPressed,
-  Duration duration = const Duration(seconds: 4),
-}) {
-  ScaffoldMessenger.of(context).showSnackBar(
-    SnackBar(
-      content: Text(message),
-      duration: duration,
-      action: actionLabel != null && onActionPressed != null
-          ? SnackBarAction(label: actionLabel, onPressed: onActionPressed)
-          : null,
-    ),
-  );
+/// SnackBar helpers on [BuildContext].
+extension SnackBarX on BuildContext {
+  /// Displays a floating [SnackBar] with an optional [SnackBarAction] (e.g.
+  /// UNDO or Retry). Safe to call from any [BuildContext] that has a
+  /// [ScaffoldMessenger] in scope.
+  void showSnackBar({
+    required String message,
+    String? actionLabel,
+    VoidCallback? onActionPressed,
+    Duration duration = const Duration(seconds: 4),
+  }) {
+    ScaffoldMessenger.of(this).showSnackBar(
+      SnackBar(
+        behavior: SnackBarBehavior.floating,
+        content: Text(message),
+        duration: duration,
+        action: actionLabel != null && onActionPressed != null
+            ? SnackBarAction(label: actionLabel, onPressed: onActionPressed)
+            : null,
+      ),
+    );
+  }
 }

@@ -9,29 +9,66 @@
     "exams": "পরীক্ষা",
     "general": "সাধারণ"
   },
-  "markAllRead": "সবকথা পঠিত চিহ্নিত করুন",
+  "markAllRead": "সবকথা পঠিত করুন",
+  "swipe": {
+    "markRead": "পঠিত হিসেবে চিহ্নিত করুন",
+    "markUnread": "অপঠিত হিসেবে চিহ্নিত করুন",
+    "markedRead": "পঠিত হিসেবে চিহ্নিত হয়েছে",
+    "markedUnread": "অপঠিত হিসেবে চিহ্নিত হয়েছে"
+  },
+  "marked_as_read": "পঠিত হিসেবে চিহ্নিত হয়েছে",
+  "marked_as_unread": "অপঠিত হিসেবে চিহ্নিত হয়েছে",
+  "undo": "পূর্বাবস্থায় ফেরান",
+  "attachment": {
+    "view": "সংযুক্তি দেখুন"
+  },
   "badge": {
     "new": "নতুন"
   },
   "empty": {
-    "caughtUp": "আপনি সব নোটিস দেখে ফেলেছেন",
-    "noNotices": "এখনও কোন নোটিস নেই",
-    "subtitle": "আপনার স্কুলের নতুন নোটিসগুলো এখানে দেখাবে"
+    "caughtUp": "সব নোটিশ পড়া হয়ে গেছে",
+    "caughtUpSubtitle": "আপনি সবগুলো নোটিশ পড়ে ফেলেছেন।",
+    "noNotices": "এখনো কোনো নোটিশ নেই",
+    "subtitle": "আপনার স্কুলের নতুন নোটিশ এখানে দেখা যাবে"
   },
   "error": {
-    "load": "নোটিস লোড করা যায়নি",
+    "load": "নোটিস লোড করা যায়নি",
     "connection": "সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
-    "markRead": "পঠিত চিহ্নিত করা যায়নি"
+    "markRead": "পঠিত চিহ্নিত করা যায়নি",
+    "markUnread": "অপঠিত চিহ্নিত করা যায়নি",
+    "offline": "ইন্টারনেট সংযোগ নেই"
   },
   "retry": "আবার চেষ্টা করুন",
+  "resetNotices": "নোটিস রিসেট করুন",
   "debug": {
-    "simulateNextError": "পরবর্তী ত্রুটি সিমুলেট করুন"
+    "simulateNextError": "পরবর্তী ত্রুটি সিমুলেট করুন",
+    "simulateError": "ত্রুটির অবস্থা দেখান",
+    "nextRequestWillFail": "পরবর্তী অনুরোধ একবার ব্যর্থ হবে"
   },
   "time": {
     "justNow": "এখনই",
     "minutesAgo": "{{count}} মিনিট আগে",
     "hoursAgo": "{{count}} ঘণ্টা আগে",
     "yesterday": "গতকাল",
-    "daysAgo": "{{count}} দিন আগে"
+    "daysAgo": "{{count}} দিন আগে",
+    "weekdayMon": "সোম",
+    "weekdayTue": "মঙ্গল",
+    "weekdayWed": "বুধ",
+    "weekdayThu": "বৃহস্পতি",
+    "weekdayFri": "শুক্র",
+    "weekdaySat": "শনি",
+    "weekdaySun": "রবি",
+    "monthJan": "জানু",
+    "monthFeb": "ফেব",
+    "monthMar": "মার্চ",
+    "monthApr": "এপ্রিল",
+    "monthMay": "মে",
+    "monthJun": "জুন",
+    "monthJul": "জুলাই",
+    "monthAug": "আগস্ট",
+    "monthSep": "সেপ্ট",
+    "monthOct": "অক্টো",
+    "monthNov": "নভে",
+    "monthDec": "ডিসে"
   }
 }

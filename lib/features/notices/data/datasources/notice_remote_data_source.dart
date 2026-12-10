@@ -31,6 +31,12 @@ class NoticeRemoteDataSource {
     return response.data as Map<String, dynamic>;
   }
 
+  /// Marks a single notice as unread on the server.
+  Future<Map<String, dynamic>> markNoticeAsUnread(String id) async {
+    final response = await _apiClient.post('/notices/$id/unread');
+    return response.data as Map<String, dynamic>;
+  }
+
   /// Marks all notices as read on the server.
   /// Returns the number of newly-read notices.
   Future<int> markAllNoticesAsRead() async {

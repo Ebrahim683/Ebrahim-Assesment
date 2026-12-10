@@ -10,28 +10,65 @@
     "general": "General"
   },
   "markAllRead": "Mark all read",
+  "swipe": {
+    "markRead": "Mark read",
+    "markUnread": "Mark unread",
+    "markedRead": "Marked as read",
+    "markedUnread": "Marked as unread"
+  },
+  "marked_as_read": "Marked as read",
+  "marked_as_unread": "Marked as unread",
+  "undo": "UNDO",
+  "attachment": {
+    "view": "View attachment"
+  },
   "badge": {
     "new": "New"
   },
   "empty": {
     "caughtUp": "You're all caught up",
+    "caughtUpSubtitle": "You have read all your notices.",
     "noNotices": "No notices yet",
     "subtitle": "New notices from your school show up here"
   },
   "error": {
     "load": "Couldn't load notices",
     "connection": "Check your connection and try again.",
-    "markRead": "Couldn't mark as read"
+    "markRead": "Couldn't mark as read",
+    "markUnread": "Couldn't mark as unread",
+    "offline": "No internet connection"
   },
   "retry": "Retry",
+  "resetNotices": "Reset notices",
   "debug": {
-    "simulateNextError": "Simulate Next Error"
+    "simulateNextError": "Simulate Next Error",
+    "simulateError": "Show error state",
+    "nextRequestWillFail": "Next request will fail once"
   },
   "time": {
     "justNow": "just now",
-    "minutesAgo": "{{count}} minutes ago",
-    "hoursAgo": "{{count}} hours ago",
+    "minutesAgo": "{{count}} min ago",
+    "hoursAgo": "{{count}} h ago",
     "yesterday": "Yesterday",
-    "daysAgo": "{{count}} days ago"
+    "daysAgo": "{{count}} days ago",
+    "weekdayMon": "Mon",
+    "weekdayTue": "Tue",
+    "weekdayWed": "Wed",
+    "weekdayThu": "Thu",
+    "weekdayFri": "Fri",
+    "weekdaySat": "Sat",
+    "weekdaySun": "Sun",
+    "monthJan": "Jan",
+    "monthFeb": "Feb",
+    "monthMar": "Mar",
+    "monthApr": "Apr",
+    "monthMay": "May",
+    "monthJun": "Jun",
+    "monthJul": "Jul",
+    "monthAug": "Aug",
+    "monthSep": "Sep",
+    "monthOct": "Oct",
+    "monthNov": "Nov",
+    "monthDec": "Dec"
   }
 }
